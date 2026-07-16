@@ -1,0 +1,11 @@
+# Extracción e Ingesta
+gdown
+
+# Conexión y Base de Datos
+pandas
+
+# Machine Learning & Inferencia (Producción)
+joblib==1.5.3
+scikit-learn==1.9.0
+lightgbm==4.6.0
+xgboost==3.3.0
